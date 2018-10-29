@@ -1,0 +1,1 @@
+![Quadcopter for demo](https://github.com/DroneTutor/Quadcopter-Mechanical-Design-Basic/blob/master/20181004_172928.jpg)
