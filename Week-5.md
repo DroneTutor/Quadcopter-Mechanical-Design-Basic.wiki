@@ -18,6 +18,7 @@ Electronics work
 ![](https://github.com/DroneTutor/Quadcopter-Mechanical-Design-Basic/blob/master/20181118_143712.jpg)
 
 2 Test with Mission Planner
+
 Setup Mission Planner on laptop, and set the correct COM port number
 ![](https://github.com/DroneTutor/Quadcopter-Mechanical-Design-Basic/blob/master/MP.png)
 
