@@ -1,4 +1,5 @@
 Mechanic work
+
 1 Polish the branch cut on sand paper. 
 Polish the branch end to get all 4 branches as the same length.
 ![](https://github.com/DroneTutor/Quadcopter-Mechanical-Design-Basic/blob/master/20181118_124710.jpg)
@@ -12,6 +13,7 @@ Finshed branches shown as following pics
 ![](https://github.com/DroneTutor/Quadcopter-Mechanical-Design-Basic/blob/master/20181118_145346.jpg)
 
 Electronics work
+
 1 Connect electronic components
 ![](https://github.com/DroneTutor/Quadcopter-Mechanical-Design-Basic/blob/master/20181118_143712.jpg)
 
