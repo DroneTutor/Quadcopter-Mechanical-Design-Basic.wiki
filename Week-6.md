@@ -11,11 +11,11 @@ Calibration of acceleration sensor, electronics compass, radio channels and flig
 Remote controller already associated the 2 handles with 4 radio channels. Manually set in remote controller to associate the SwC and radio channel 5 (Note, radio channel 5 should be physically connected on receiver)  
 Once calibration is done successfully, the flight data interface on Mission Planner will show level status if leaving the flight controller on the flat desk.  
 
-![](https://github.com/DroneTutor/Quadcopter-Mechanical-Design-Basic/blob/master/drone20181126_1.mp4)
+[calibration 1](https://github.com/DroneTutor/Quadcopter-Mechanical-Design-Basic/blob/master/drone20181126_1.mp4)
 
-![](https://github.com/DroneTutor/Quadcopter-Mechanical-Design-Basic/blob/master/drone20181126_2.mp4)
+[calibration 2](https://github.com/DroneTutor/Quadcopter-Mechanical-Design-Basic/blob/master/drone20181126_2.mp4)
 
-![](https://github.com/DroneTutor/Quadcopter-Mechanical-Design-Basic/blob/master/drone20181126_4.mp4)
+[calibration 3](https://github.com/DroneTutor/Quadcopter-Mechanical-Design-Basic/blob/master/drone20181126_4.mp4)
 
 2 Electronics system test on desktop.
 Set up the electronics system, and connect ESC&motor with the flight controller output. 
